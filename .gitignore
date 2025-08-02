@@ -1,0 +1,21 @@
+# Ignore Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Ignore build output
+bin/
+obj/
+
+# Ignore NuGet packages
+*.nupkg
+packages/
+
+# Ignore user-specific files
+*.log
+*.DS_Store
+*.env
+
+# Ignore Rider IDE files (if applicable)
+.idea/
